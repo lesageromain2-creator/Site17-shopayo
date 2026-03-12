@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Figma template design tokens */
+  --color-background: #EEEEEE;
+  --color-headline: #171615;
+  --color-body: #2C2825;
+  --color-caption: #575757;
+  --color-link: #2C2825;
+  --color-divider: #595959;
+  --color-divider-light: #E9E9E9;
+  --color-accent: #FFC800;
+  --color-accent-muted: #F7F7F7;
+  --color-footer-gradient: #4B4605;
+}
+
+body {
+  font-family: var(--font-body), system-ui, sans-serif;
+  background: var(--color-background);
+  color: var(--color-body);
+}
+
+@keyframes mediaCarousel {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.scrollbar-hide {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
