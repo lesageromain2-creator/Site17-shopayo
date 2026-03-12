@@ -35,7 +35,7 @@ export default function HomePage() {
               src="/images/hero.png"
               alt="Le Shopayado — atelier et galerie"
               fill
-              className="object-cover"
+              className="object-cover object-[75%_50%]"
               sizes="(max-width: 768px) 100vw, 1120px"
               priority
             />
