@@ -39,8 +39,8 @@ export default function HomePage() {
               sizes="(max-width: 768px) 100vw, 1120px"
               priority
             />
-            {/* Sticker type Figma — badge jaune */}
-            <div className="absolute inset-0 flex items-center justify-center p-4 md:p-[50px]">
+            {/* Sticker type Figma — badge jaune (à droite pour ne pas recouvrir la personne) */}
+            <div className="absolute inset-0 flex items-center justify-end p-4 md:p-8 md:pr-12">
               <div className="bg-accent rounded-[12px] shadow-sm flex flex-col items-center justify-center gap-2 px-6 py-5 md:px-8 md:py-[50px]">
                 <span className="font-heading font-bold text-caption uppercase text-body text-center">
                   Bienvenue
